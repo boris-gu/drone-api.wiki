@@ -29,6 +29,19 @@ Welcome to the drone-api wiki!
 &ensp;&ensp;`yaw:float=None` - угол в радианах  
 &ensp;&ensp;`yaw_head_first:bool=False` - если True, то голова БпЛА повернута в сторону точки. Конфликтует с параметром `yaw`, использовать только один из них
 
+**`get_global_pose(alt_type)`** - _return latitude, longitude, altitude_, возвращает глобальные координаты БпЛА в метрах.  
+&ensp;&ensp;Параметры:  
+&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться возвращаемая высота. Возможные значения: 'START' (точка старта), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
+
+**`set_global_pose(latitude, longitude, altitude, yaw, yaw_head_first, alt_type)`** - установить глобальную позицию БпЛА. Если какой-то параметр не задан, то устанавливается значение предыдущей команды.  
+&ensp;&ensp;Параметры:  
+&ensp;&ensp;`latitude:float=None` - широта в градусах  
+&ensp;&ensp;`longitude:float=None` - долгота в градусах  
+&ensp;&ensp;`altitude:float=None` - высота в метрах  
+&ensp;&ensp;`yaw:float=None` - угол в радианах  
+&ensp;&ensp;`yaw_head_first:bool=False` - если True, то голова БпЛА повернута в сторону точки. Конфликтует с параметром `yaw`, использовать только один из них  
+&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться получаемая высота. Возможные значения: 'START' (точка старта), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
+
 **`point_is_reached()`** - _return True/False_, проверка, достигнута ли точка, заданная функцией `set_local_pose`
 
 **`set_velocity(x, y, z, yaw)`** - установить вектора скорости и скорость вращения по оси yaw.  
