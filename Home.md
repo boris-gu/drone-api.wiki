@@ -31,7 +31,7 @@ Welcome to the drone-api wiki!
 
 **`get_global_pose(alt_type)`** - _return latitude, longitude, altitude_, возвращает глобальные координаты БпЛА в метрах.  
 &ensp;&ensp;Параметры:  
-&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться возвращаемая высота. Возможные значения: 'START' (точка старта), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
+&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться возвращаемая высота. Возможные значения: 'START' (точка старта, получаемая при вызове `start()`), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
 
 **`set_global_pose(latitude, longitude, altitude, yaw, yaw_head_first, alt_type)`** - установить глобальную позицию БпЛА. Если какой-то параметр не задан, то устанавливается значение предыдущей команды.  
 &ensp;&ensp;Параметры:  
@@ -40,7 +40,7 @@ Welcome to the drone-api wiki!
 &ensp;&ensp;`altitude:float=None` - высота в метрах  
 &ensp;&ensp;`yaw:float=None` - угол в радианах  
 &ensp;&ensp;`yaw_head_first:bool=False` - если True, то голова БпЛА повернута в сторону точки. Конфликтует с параметром `yaw`, использовать только один из них  
-&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться получаемая высота. Возможные значения: 'START' (точка старта), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
+&ensp;&ensp;`alt_type:string='START'` - от чего будет считаться получаемая высота. Возможные значения: 'START' (точка старта, получаемая при вызове `start()`), 'SEA' (уровень моря), 'ELLIPSOID' (эллипсоид wgs 84).
 
 **`point_is_reached()`** - _return True/False_, проверка, достигнута ли точка, заданная функцией `set_local_pose`
 
