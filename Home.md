@@ -22,6 +22,9 @@ Welcome to the drone-api wiki!
 **`is_shutdown()`** - _return True/False_, проверка, если ли еще связь с ROS.
 
 **`get_local_pose()`** - _return x, y, z, roll, pitch, yaw_, возвращает локальные координаты дрона в метрах и углы roll, pitch, yaw в радианах.
+<p align="center">
+<img src=https://raw.githubusercontent.com/boris-gu/drone-api/master/wiki_img/Drone.png width=400 alt="Drone"/>
+</p>
 
 **`set_local_pose(x, y, z, yaw, yaw_head_first)`** - установить локальную позицию дрона. Если какой-то параметр не задан, то устанавливается значение предыдущей команды.  
 &ensp;&ensp;Параметры:  
