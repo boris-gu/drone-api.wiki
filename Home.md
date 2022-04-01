@@ -6,7 +6,7 @@ Welcome to the drone-api wiki!
 Класс управления БпЛА
 
 ### Методы
-**`Drone_api(allowable_error, redefine_zero_point)`** - создание объекта. Объявляются необходимые переменные, активируется ROS.
+**`Drone_api(allowable_error, redefine_zero_point)`** - создание объекта. Объявляются необходимые переменные, активируется ROS.  
 &ensp;&ensp;Параметры:  
 &ensp;&ensp;`allowable_error:float=0.5` - координата в метрах  
 &ensp;&ensp;`redefine_zero_point:bool=False` - координата в метрах
