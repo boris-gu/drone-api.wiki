@@ -1,5 +1,5 @@
 Welcome to the drone-api wiki!
-# Описание API
+
 Здесь описываются классы API, их параметры и методы
 
 ## Drone_api
